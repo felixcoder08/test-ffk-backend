@@ -20,7 +20,7 @@ export class AuthService {
       },
     });
 
-    // même message dans les deux cas pour ne pas révéler quels comptes existent
+    // Vérifier si l'utilisateur existe et si le mot de passe correspond
     if (!user || !(await bcrypt.compare(dto.password, user.password))) {
       throw new UnauthorizedException('Informations de connexion invalides');
     }

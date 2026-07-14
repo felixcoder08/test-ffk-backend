@@ -5,7 +5,7 @@ import { GeneratedUserDto } from './dto/generated-user.dto';
 @Injectable()
 export class UserGeneratorService {
   generate(count: number): GeneratedUserDto[] {
-    // dédup dans le lot, sinon l'import rejette des lignes pour rien
+    // Génère un tableau d'utilisateurs fictifs avec des données aléatoires, en s'assurant que les noms d'utilisateur et les emails sont uniques.
     const usedUsernames = new Set<string>();
     const usedEmails = new Set<string>();
 
